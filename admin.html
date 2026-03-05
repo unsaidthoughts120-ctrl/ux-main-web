@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel — UX-URDUJA-YOT</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div class="login-page" id="login-page">
+  <div class="login-card">
+    <h1>Admin <span>Login</span></h1>
+    <div class="sub">Enter your password</div>
+    <input type="password" id="admin-pass" class="finput" placeholder="Password">
+    <button class="btn btn-p" id="login-btn">Login</button>
+  </div>
+</div>
+
+<!-- ADMIN DASHBOARD -->
+<div class="admin-wrap" id="admin-dashboard" style="display:none;">
+  <div class="admin-side">
+    <div class="admin-brand">
+      <h2>UX-<span>Admin</span></h2>
+      <p>Manage videos</p>
+    </div>
+    <div class="aside-item active" data-sec="dashboard">Dashboard</div>
+    <div class="aside-item" data-sec="upload">Upload Video</div>
+    <div class="aside-item" data-sec="manage">Manage Videos</div>
+    <hr class="aside-divider">
+    <div class="aside-item danger" id="logout-btn">Logout</div>
+  </div>
+
+  <div class="admin-main">
+    <div class="admin-topbar">
+      <h1 id="admin-top-title">Dashboard</h1>
+    </div>
+    <div class="admin-body">
+      <!-- Dashboard panel -->
+      <div class="panel-sec active" id="dashboard-panel">
+        <div class="stats-row">
+          <div class="stat-box">
+            <div class="stat-val" id="total-videos">0</div>
+            <div class="stat-lbl">Total Videos</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-val" id="total-views">0</div>
+            <div class="stat-lbl">Total Views</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Upload panel -->
+      <div class="panel-sec" id="upload-panel">
+        <div class="aform">
+          <h3>Upload Video</h3>
+          <div class="fgrid">
+            <div class="fg fw">
+              <label class="flbl">Video Title</label>
+              <input type="text" id="video-title" class="finput">
+            </div>
+            <div class="fg fw">
+              <label class="flbl">Video URL (MP4)</label>
+              <input type="text" id="video-url" class="finput">
+            </div>
+            <div class="fg fw">
+              <button class="btn btn-p" id="upload-video-btn">Upload Video</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Manage Videos panel -->
+      <div class="panel-sec" id="manage-panel">
+        <div id="video-list">
+          <!-- List of videos will appear here -->
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>
